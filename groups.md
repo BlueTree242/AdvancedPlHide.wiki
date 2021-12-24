@@ -13,3 +13,7 @@ The Groups that the player have are all combined into 1 group when applying. Thi
 # Default Group
 
 Everyone have the default group, even without permission
+
+# Adding all commands from a plugin
+# Only on Spigot 
+Add `from:<PluginName-case-sensitive>`
