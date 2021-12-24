@@ -15,4 +15,4 @@ Confused with Groups? [See Group System](groups)
 
 # Plugin not working?
 
-Fix your permissions and set `plhide.no-group` to false for ops and those with *. all groups will apply on you with blacklist mode
+Fix your permissions and set `plhide.no-group` to false for ops and those with *. all groups will apply on you with whitelist mode
