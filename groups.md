@@ -8,7 +8,7 @@ If the player has permission `plhide.group.<group_name>` they have the group
 
 # Group Merging
 
-The Groups that the player have are all combined into 1 group when applying. This means that if they have both mod and admin admin and mod tabcomplete will apply on them
+The Groups that the player have are all combined into 1 group when applying. This means that if they have both mod and admin, admin and mod tabcomplete will apply on them
 
 # Default Group
 
