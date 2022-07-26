@@ -1,6 +1,6 @@
 # How does groups work?
 
-A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist means remove some commands, Whitelist Means only show the ones entered. A player can be in whitelist using permission `plhide.whitelist-mode`. 
+A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist means remove some commands, Whitelist Means only show the ones listed. A player can be in whitelist using permission `plhide.whitelist-mode`. 
 
 ## Command Tab Completer
 (for example /warp /gamemode etc)
