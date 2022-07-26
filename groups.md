@@ -6,7 +6,7 @@ A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist
 (for example /warp /gamemode etc)
 - Blacklist (default) Removes the commands in the config
 - Whitelist (`plhide.whitelist-mode`) 
- - Normally removes all all commands EXCEPT the ones in confi
+ - Normally removes all all commands EXCEPT the ones in config
 
 ## Sub-args TabCompleter
 (for example /gamemode creative or /warp shop)
