@@ -5,11 +5,11 @@ A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist
 ## Command Tab Completer
 (for example /warp /gamemode etc)
 - Blacklist (default) Removes the commands in the config
-- Whitelist (`plhide.whitelist-mode`) Normally removes all all commands EXCEPT the ones in config, doesn't work for subarg
+- Whitelist (`plhide.whitelist-mode`) Normally removes all all commands EXCEPT the ones in config.
 
 ## Sub-Command Tab Completer
 (for example /warp /gamemode etc)
-- Blacklist (default) Removes the commands in the config
+- Blacklist (default) Removes the commands in the config (does not work if you only listed the command alone in the config, you need `commandname *`
 - Whitelist (`plhide.whitelist-mode`) Shows only the commands in config. **Doesn't do anything if you did not mention the command in the config, try adding something like `commandname ~` to remove every subarg (subcommand)**
 
 # Give group to player
