@@ -7,7 +7,7 @@ A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist
 - Blacklist (default) Removes the commands in the config
 - Whitelist (`plhide.whitelist-mode`) Normally removes all all commands EXCEPT the ones in config, doesn't work for subarg
 
-## Command Tab Completer
+## Sub-Command Tab Completer
 (for example /warp /gamemode etc)
 - Blacklist (default) Removes the commands in the config
 - Whitelist (`plhide.whitelist-mode`) Shows only the commands in config. **Doesn't do anything if you did not mention the command in the config, try adding something like `command ~` to remove every command**
