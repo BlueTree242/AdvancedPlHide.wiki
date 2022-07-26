@@ -23,6 +23,8 @@ If the player has permission `plhide.group.<group_name>` they have the group
 
 The Groups that the player have are all combined into 1 group when applying. This means that if they have both mod and admin, admin and mod tabcomplete will apply on them
 
+So simply just give every group it's respective group permission, plugin will combine the permissions it finds
+
 # Default Group
 
 Everyone have the default group, even without permission
