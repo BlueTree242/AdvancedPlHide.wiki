@@ -5,15 +5,7 @@ A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist
 ## Command Tab Completer
 (for example /warp /gamemode etc)
 - Blacklist (default) Removes the commands in the config
-- Whitelist (`plhide.whitelist-mode`) 
- - Normally removes all all commands EXCEPT the ones in config
-
-## Sub-args TabCompleter
-(for example /gamemode creative or /warp shop)
-- Blacklist mode (Default) will remove the sub-args in config
-- Whitelist mode (`plhide.sub-whitelist-mode`) if you entered the command sub arg in config (for example `gamemode survival`) it will remove all the sub-args (creative, spectator, etc) and keep survival only when you do `/gamemode`, if you didn't mention the command in config it will ignore (all will be shown)
-
-(Currently doesn't support vanilla commands)
+- Whitelist (`plhide.whitelist-mode`) Normally removes all all commands EXCEPT the ones in config, doesn't work for subarg
 
 # Give group to player
 
@@ -27,7 +19,7 @@ So simply just give every group it's respective group permission, plugin will co
 
 # Default Group
 
-Everyone have the default group, even without permission
+The default group is applied to player with no groups found, you should give it's permission to default group in your permissions manager and other groups that inherit default have their corresponding permissions, and groups player has permission to will be merged into one
 
 # Adding all commands from a plugin
 ## Only on Spigot 
