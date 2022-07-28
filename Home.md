@@ -1,18 +1,19 @@
-# How to use AdvancedPlHide
+# Intrudoction
 
-First, lets see what the plugin does.
+AdvancedPlHide is a Spigot, Bungeecord and velocity Plugin to control your tab completer, it is designed for **1.8-1.19.1** servers. it currently has little features but they are planned to expand in the future!
 
-# How does it work?
+# Installing the Plugin
 
-We use packets to modify tab completer. Removing ones that can leak your plugin list, it also block some hack clients from finding them.
-
-So, sometimes you would like to customize your tab completer, this is why we added groups
-
-# Groups
-
-Confused with Groups? [See Group System](groups)
-
+1. Drop the plugin into the plugins folder
+2. On Spigot, install ProtocolLib, on Bungee/Velocity install protocolize
+3. Configure plugin and the permissions
+4. Reload with `/aph reload` (`/aphv` for velocity, `/aphb` for bungee)
 
 # Plugin not working?
 
-Fix your permissions and set `plhide.no-group` to false for ops and those with *. **all groups will apply on you with whitelist mode**
+ - If player is op or has * Permission, make sure they do not have `plhide.no-group` permission or no groups will be applied on them
+
+ - Are you trying to list commands in whitelist mode? make sure all players are in whitelist mode with permission `plhide.whitelist-mode`
+
+
+## Please read the other pages before configuring this plugin

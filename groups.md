@@ -1,31 +1,39 @@
-# How does groups work?
+# Groups
 
-A group contains a list of tabcomplete, either blacklsit or whitelist. Blacklist means remove some commands, Whitelist Means only show the ones listed. A player can be in whitelist using permission `plhide.whitelist-mode`. 
+Groups is a group of tabcomplete, where you configure a list of tabcomplete and plugin will apply them to the player with the group.
 
-## Command Tab Completer
-(for example /warp /gamemode etc)
-- Blacklist (default) Removes the commands in the config
-- Whitelist (`plhide.whitelist-mode`) Normally removes all all commands EXCEPT the ones in config.
+## Group Name
 
-## Sub-Command Tab Completer
-(for example /warp /gamemode etc)
-- Blacklist (default) Removes the commands in the config (does not work if you only listed the command alone in the config, you need `commandname *`
-- Whitelist (`plhide.whitelist-mode`) Shows only the commands in config. **Doesn't do anything if you did not mention the command in the config, try adding something like `commandname ~` to remove every subarg (subcommand)**
+The name used to give player the permission, the permission is `plhide.group.<name>`
 
-# Give group to player
+**Note:** Default group is added to players who has no groups [Read about Group Merging](#group-merging)
+## TabComplete
 
-If the player has permission `plhide.group.<group_name>` they have the group
+It is a list of commands to show or not show, Depending on the mode as shown below
 
-# Group Merging
+# Subarg Tab Complete
 
-The Groups that the player have are all combined into 1 group when applying. This means that if they have both mod and admin, admin and mod tabcomplete will apply on them
+Subarg TabCompletion can be controlled too, the same behaviour as regular, but the only difference is that in whitelist mode (see below) it will keep all completions as normal, but if you add the command to config, ex. `commandname test` it will remove all except test, but if this isn't there all of the entries will be shown.
 
-So simply just give every group it's respective group permission, plugin will combine the permissions it finds
+## Group Modes
 
-# Default Group
+They are modes that are set by permissions, the player has blacklist mode by default and can be turned to whitelist using `plhide.whitelist-mode` permission.
 
-The default group is applied to player with no groups found, you should give it's permission to default group in your permissions manager and other groups that inherit default have their corresponding permissions, and groups player has permission to will be merged into one
+**Blacklist Mode:** Removes the commands listed in the config, any command that matches the config will be removed
 
-# Adding all commands from a plugin
-## Only on Spigot 
-Add `from:<PluginName-case-sensitive>`
+ - **Example**: `- "ban"` ban command will be removed from tab complete
+
+**Whitelist Mode:** Removes all commands, except the commands listed, any command that matches will be kept.
+
+ - **Example:** `- "warp"` the warp command will show up to the player, as well as other commands listed ONLY
+
+## Group Merging
+
+Merging groups is really simple, Plugin will gather all the groups in the config and check which groups player has got, from permissions, and it will **merge these groups into 1** and apply this when controlling the player's tab completion, so all you have to do is to give all your groups their permissions (and give defaul group) **Make sure all groups inherit default group in your permission manager**.
+
+## Note
+
+**Listing commands that wouldn't show up to player already will never show up because plugin removes existing ones and never adds new ones**
+
+
+

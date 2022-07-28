@@ -1,0 +1,1 @@
+Something not working? Have feature request, or a Bug Report? Confused about something? Join our [Discord](https://advancedplhide.ml/support)
