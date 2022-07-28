@@ -26,7 +26,7 @@ Default:
  - 'plhide.group.default'
 
 Admin:
- - 'group.default' //Inherit all permissions from default group
+ - 'group.default' #Inherit all permissions from default group
  - 'plhide.group.admin'
 ```
 
