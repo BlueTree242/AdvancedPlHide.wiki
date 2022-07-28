@@ -16,4 +16,4 @@ AdvancedPlHide is a Spigot, Bungeecord and velocity Plugin to control your tab c
  - Are you trying to list commands in whitelist mode? make sure all players are in whitelist mode with permission `plhide.whitelist-mode`
 
 
-## Please read the other pages before configuring this plugin
+## Please read the other pages at the side bar before configuring this plugin

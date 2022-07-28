@@ -1,3 +1,6 @@
+<p align="center"><img src="https://i.imgur.com/sXYhT1H.png" width="120" height="120"></p>
+
+
 ## AdvancedPlHide
 * [Home](https://github.com/BlueTree242/AdvancedPlHide/wiki)
 * [Group System](https://github.com/BlueTree242/AdvancedPlHide/wiki/groups)
