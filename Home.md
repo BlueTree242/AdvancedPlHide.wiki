@@ -1,19 +1,45 @@
 # Intrudoction
 
-AdvancedPlHide is a Spigot, Bungeecord and velocity Plugin to control your tab completer, it is designed for **1.8-1.19.1** servers. it currently has little features but they are planned to expand in the future!
+**AdvancePlHide** is a plugin designed to control what the client can see when using tab-completion.
 
-# Installing the Plugin
+This kind of functionality isn’t widely available in the plugin ecosystem—so this plugin was created to fill that gap.
 
-1. Drop the plugin into the plugins folder
-2. On Spigot, install ProtocolLib, on Bungee/Velocity install protocolize
-3. Configure plugin and the permissions
-4. Reload with `/aph reload` (`/aphv` for velocity, `/aphb` for bungee)
+It doesn’t just hide `plugin:command` entries from the tab list; it also blocks plugin completions from showing up after
+commands like `/ver` (try it on your server without this plugin and watch your plugin list!).
 
-# Plugin not working?
+The plugin also gives you full control over which commands are visible to clients, so your plugins don’t accidentally
+expose themselves.  
+You can specify a list of visible commands or block specific ones from showing up.
+> **Note:** This only affects tab-completion—it does **not** prevent commands from being executed.
 
- - If player is op or has * Permission, make sure they do not have `plhide.no-group` permission or no groups will be applied on them
+# Requirements
 
- - Are you trying to list commands in whitelist mode? make sure all players are in whitelist mode with permission `plhide.whitelist-mode`
+### Spigot & Paper
 
+- Supported versions: **1.8 – 1.21.8**+
+- Requires: [ProtocolLib](https://github.com/dmulloy2/ProtocolLib)
 
-## Please read the other pages at the side bar before configuring this plugin
+### Paper 1.20.6+
+
+- Supported versions: **1.20.6 – 1.21.8**+
+- No dependencies required — it works out of the box.
+
+### BungeeCord & Velocity
+
+- Requires: [Protocolize](https://github.com/Exceptionflug/protocolize)
+
+# Installation
+
+1. Read the requirements above for your server. Install any required plugins.
+2. Drop the jar file into your `plugins` folder.
+3. Restart your server. The plugin should work instantly.
+4. If you want, read the rest of the pages to learn how to configure the plugin for customized tab-completion.
+5. If you performed the previous step, reload using `/aph reload` (or `/aphv` or `/aphb` based on your platform).
+
+# Plugin Not Working?
+
+- If the player is OP or has `*` permission, make sure they **do not** have the `plhide.no-group` permission — or no groups will be applied to them.
+
+- Are you using whitelist mode? Make sure players have the `plhide.whitelist-mode` permission for it to take effect.
+
+## Please read the other pages in the sidebar before configuring this plugin.

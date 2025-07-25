@@ -1,64 +1,114 @@
 # Frequently Asked Questions
 
-## How to give a player multiple groups at once?
+---
 
-Just make sure the player has permission for the groups, and plugin will simply apply them all at once
+## How do I give a player multiple groups at once?
 
-**Example: (Whitelist Mode)**
+Just give them permission for each group—they’ll automatically receive the combined tab-completion rules from all of them.
+
+> **Note:** The example below uses **whitelist mode**, which is **not** the default.  
+> Make sure players have the `plhide.whitelist-mode` permission if you're using this setup.
+
+**Example (Whitelist Mode):**
 
 ```yaml
 groups: 
   default:
     tabcomplete:
-     - "warp"
-     - "kit"
+      - "warp"
+      - "kit"
 
   admin:
     tabcomplete:
-     - "ban"
-     - "mute"
+      - "ban"
+      - "mute"
 ```
 
-**Permission Manager:**
+**Permissions Setup:**
+
 ```yaml
-Default: 
- - 'plhide.whitelist-mode'
- - 'plhide.group.default'
+Default:
+  - 'plhide.whitelist-mode'
+  - 'plhide.group.default'
 
 Admin:
- - 'group.default' #Inherit all permissions from default group
- - 'plhide.group.admin'
+  - 'group.default'       # Inherits all default permissions
+  - 'plhide.group.admin'
 ```
 
-Now Admins can see ban and mute, as well as warp and kit, while default players cannot see mute or kick (assuming you have whitelist mode)
+✅ Admins will see `/warp`, `/kit`, `/ban`, and `/mute`.  
+❌ Regular players will only see `/warp` and `/kit`—not `/ban` or `/mute`.
 
-## Give a group to a player
-
-pretty simple, give `plhide.group.<name>` to the player (or the group)
-
-## What is a mode?
-
-The mode, or the Group Mode is the mode where the commands are applied, for **Blacklist (default)** Mode, The listed commands will be removed from tabcomplete, for **Whitelist (plhide.whitelist-mode)** Mode, The listed commands will be shown and all others will be removed. [More Detailed Information](Groups.md#group-modes)
-
-## Operator `*`
-
-This operator just means ALL, for example `ban *` (in blacklist mode) will not tab complete player names when trying to ban, and in whitelist mode there will be no difference
-
-**NOTE:** You cannot use that in plain commands, only in subargs, so it cannot be `* BlueTree242` this won't work
-
-## Add all commands for a plugin
-
-**Only works on Spigot**
-
-It's simple, add `from:PluginName` in your config, it will add all commands, Ex. `from:WorldEdit`
-
-## Groups not working Correctly?
-
-- Check if all your groups in your permission manager have their permissions
-- Check if default in your permission manager has `plhide.group.default` and that all groups inherit it
-- Check that the player has the correct group mode that you want to use
-- Make sure player is not op or does not have * Permission, it sometimes breaks as it gives player all permissions sometimes, note that `plhide.no-group` overrides all group permissions.
+> Want this to work in **blacklist mode** instead? Just remove `plhide.whitelist-mode` and reverse the logic:  
+> listed commands will be hidden instead of shown.
 
 
+---
 
+## How do I give a group to a player?
+
+Just add the permission:
+
+```
+plhide.group.<name>
+```
+
+to the player or to their permission group. That’s it.
+
+---
+
+## What is a "mode"?
+
+The mode defines how the tab-complete list is filtered:
+
+- **Blacklist Mode** *(default)*:  
+  Commands listed will be **removed** from tab-completion.
+
+- **Whitelist Mode** *(requires `plhide.whitelist-mode`)*:  
+  **Only** the listed commands will be shown—all others are hidden.
+
+👉 For a full breakdown, see [Group Modes](Groups.md#group-modes)
+
+---
+
+## What does the `*` operator do?
+
+The `*` operator means “everything” in sub-arguments.
+
+- In **blacklist mode**, using `ban *` will block player name suggestions when typing `/ban`.
+- In **whitelist mode**, it doesn't change anything—names will still show up unless excluded.
+
+> **Important:** You can **only** use `*` in sub-args.  
+> You **can’t** do `* BlueTree242`—that won’t work.
+
+---
+
+## How do I allow all commands from a specific plugin?
+
+> **Note:** This only works on **Spigot** and **Paper**.
+
+Use the `from:` keyword with the plugin name:
+
+```yaml
+- from:WorldEdit
+```
+
+This will automatically include all tab-complete commands registered by WorldEdit.
+
+---
+
+## My groups aren't working properly?
+
+Here’s a quick checklist to troubleshoot:
+
+- ✅ Did you give the right permissions to all groups in your permission manager?
+- ✅ Does your `default` group have `plhide.group.default`?
+- ✅ Do other groups inherit from `default`?
+- ✅ Is the player in the correct **mode** (`blacklist` or `whitelist`)?
+- ⚠️ Is the player **OP** or have `*` permissions?  
+  That can break things—some permissions plugins give OPs *everything* by default.
+- ⚠️ Did you accidentally give them `plhide.no-group`?  
+  That overrides all group permissions completely.
+
+---
 
