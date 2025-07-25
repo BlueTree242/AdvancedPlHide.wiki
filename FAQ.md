@@ -67,7 +67,7 @@ The mode defines how the tab-complete list is filtered:
 - **Whitelist Mode** *(requires `plhide.whitelist-mode`)*:  
   **Only** the listed commands will be shown—all others are hidden.
 
-👉 For a full breakdown, see [Group Modes](Groups.md#group-modes)
+👉 For a full breakdown, see [Group Modes](Groups#group-modes)
 
 ---
 
