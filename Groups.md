@@ -125,7 +125,6 @@ groups:
 
 - This group will apply to **all players** who do not have any specific group permission (like `plhide.group.admin`, etc.).
 - It will **hide** the listed commands from tab-completion when players are in **blacklist mode** (which is the default mode).
-- Commands like `/pl`, `/plugins`, and `/version` are commonly used to see installed plugins—and in your case, they aren’t going to work anyway. So, might as well hide them from tab-completion!
 - You can replace `example1` and `example2` with any other sensitive commands used on your server.
 
 > **Reminder:** When creating new groups, make sure **all players** have the `plhide.group.default` permission—either directly or through group inheritance.  
