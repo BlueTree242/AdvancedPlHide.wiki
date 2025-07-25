@@ -1,1 +1,1 @@
-Something not working? Have feature request, or a Bug Report? Confused about something? Join our [Discord](https://advancedplhide.ml/support)
+💬 Need help or found a bug? [Join our Discord](https://advancedplhide.bluetree242.dev/support)
